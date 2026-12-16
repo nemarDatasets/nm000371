@@ -42,7 +42,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17605/OSF.IO/NRGX6",
+      "DOI": "10.17605/OSF.IO/NRGX6",
       "URL": "https://osf.io/nrgx6/",
       "Version": "OSF file SingleWordProductionDutch-iBIDS.zip, sha256 in sourcedata/osf-nrgx6/acquisition_receipt.json"
     }
